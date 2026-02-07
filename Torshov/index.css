@@ -1,0 +1,201 @@
+body{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    box-sizing: border-box;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 3rem;
+    height: 6rem;
+    background: rgb(102, 174, 202);
+    text-decoration: none;
+}
+.menu{
+    display: flex;
+    gap: 5rem;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+}
+.menu a{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+}
+.logo a{
+    text-decoration: none;
+    color: black;
+}
+.logo img{
+    width: 100px;
+    height: 97px;
+}
+header{
+    height: 100vh;
+    background-image: url(./images/55.jpg);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+header h1{
+    font-size: 3rem;
+    background-color: teal;
+    color: aliceblue;
+    padding: 5px;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+header p{
+    margin-top: 5px;
+    font-size: 1.3rem;
+    background-color: rgb(58, 12, 92);
+    color: aliceblue;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 400;
+}
+section{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: beige;
+}
+.cards{
+    display: flex;
+    gap: 20px;
+}
+.cards img{
+    width: 100px;
+    height: 100px;
+    border-radius: 70px;
+}
+.card{
+    width: 250px;
+}
+article{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+footer{
+    display: flex;
+    flex-direction: row;
+    background-color: hsla(204, 80%, 63%, 0.863);
+    gap:30px;
+    padding: 20px;}
+     
+    footer img{
+         width: 100px;
+    height: 100px;
+    border-radius: 70px;
+    }
+
+    footer a{
+    text-decoration: none;
+    color: black;
+}
+
+.plate{
+    background-color: lightblue;
+    width: 400px;
+    display: flex;
+    gap: 15px;
+    padding: 10px;
+    margin: 40px 0px;
+}
+.plate img{
+     height:250px ;
+}
+.compy{
+    background-color: hsla(204, 86%, 57%, 0.795);
+    width: 100%;
+    margin: 0px;
+    padding: 2px;
+    text-align: center;
+}
+.orders{
+    text-align: center;
+    background-color: aliceblue;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+.whole{
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.plan{
+    width: 250px;
+    height: 150px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom:5px;
+}
+.plan button{
+    color: aliceblue;
+    background-color: rgb(0, 102, 255);
+    border: none;
+    width: 200px;
+    height: 30px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+@media ( max-width:768px){
+    .cards{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .plate{
+        background-color: lightblue;
+        width: 300px;
+        display: flex;
+        gap: 8px;
+        padding: 10px;
+        margin: 40px 0px;
+    }
+    .plate img{
+        width: 150px;
+        height: 150px;
+        margin-top: 20px;
+    }
+    nav{
+        padding: 0px 10px;
+    }
+    .menu{
+        display: flex;
+        flex-direction: column;
+        background: skyblue;
+        gap: 15px;
+        height: 200px;
+        padding: 5px 25px;
+        margin-top: 35px;
+    }
+    footer{
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        padding: 30px;
+      text-align: center;
+    }
+    .compy{
+        width: 100%;
+    }
+    .whole{
+        display: flex;
+        flex-direction: column;
+    }
+}
